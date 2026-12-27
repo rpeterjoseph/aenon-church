@@ -106,10 +106,11 @@ export default function YoungAdultsMinistryPage() {
       <section className="section-gap bg-white">
         <div className="max-w-3xl mx-auto section-padding text-center">
           <p className="reveal label-text text-navy-900/40 mb-4">Schedule</p>
-          <h2 className="reveal heading-md text-navy-900 mb-4">Gatherings coming soon</h2>
+          <h2 className="reveal heading-md text-navy-900 mb-4">Every Saturday</h2>
           <p className="reveal reveal-delay-1 body-lg mb-10">
-            We&apos;re building out our regular meeting schedule — reach out and
-            we&apos;ll let you know about the next gathering.
+            We gather every Saturday for worship, teaching, and community —
+            select youth join us too, so it&apos;s a great place to connect
+            across both groups.
           </p>
           <div className="reveal reveal-delay-2 flex flex-wrap justify-center gap-4">
             <Link href="/contact" className="btn-primary">

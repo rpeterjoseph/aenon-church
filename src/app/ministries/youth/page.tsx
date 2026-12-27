@@ -105,9 +105,10 @@ export default function YouthMinistryPage() {
       <section className="section-gap bg-white">
         <div className="max-w-3xl mx-auto section-padding text-center">
           <p className="reveal label-text text-navy-900/40 mb-4">Schedule</p>
-          <h2 className="reveal heading-md text-navy-900 mb-4">Saturdays at 7:00 PM</h2>
+          <h2 className="reveal heading-md text-navy-900 mb-4">Every Sunday · select Saturdays</h2>
           <p className="reveal reveal-delay-1 body-lg mb-10">
-            Join us every Saturday evening for worship, the Word, and community.
+            Join us for Sunday School every Sunday alongside Aenon Kids, and
+            select youth also gather with Aenon Young Adults on Saturdays.
             Bring a friend — everyone is welcome.
           </p>
           <div className="reveal reveal-delay-2 flex flex-wrap justify-center gap-4">

@@ -8,7 +8,7 @@ const ministries = [
   {
     title: 'Aenon Beloved Men',
     desc: "Building men of faith through accountability, discipleship, and brotherhood. We meet regularly for Bible study, prayer, and fellowship — equipping men to lead with integrity in their families, workplaces, and communities.",
-    schedule: 'Meets monthly',
+    schedule: 'First of every month',
     icon: Users,
     gradient: 'from-navy-800 to-navy-950',
     href: '/ministries/mens',
@@ -16,7 +16,7 @@ const ministries = [
   {
     title: 'Aenon Lovely Women',
     desc: "Empowering women to grow in faith, friendship, and spiritual depth. Through Bible studies, retreats, and community gatherings, we create a space where women can be vulnerable, supported, and strengthened in Christ.",
-    schedule: 'Meets monthly',
+    schedule: 'Monthly gatherings launching soon',
     icon: Heart,
     gradient: 'from-navy-700 to-navy-900',
     href: '/ministries/womens',
@@ -24,7 +24,7 @@ const ministries = [
   {
     title: 'Aenon Young Adults',
     desc: "A vibrant community for young adults navigating faith, career, and purpose. We gather for worship, deep conversations, and fun — discovering what it means to follow Jesus in every season of life.",
-    schedule: 'Gatherings coming soon',
+    schedule: 'Every Saturday',
     icon: Sun,
     gradient: 'from-navy-600 to-navy-800',
     href: '/ministries/young-adults',
@@ -32,7 +32,7 @@ const ministries = [
   {
     title: 'Aenon Youth',
     desc: "Helping teens grow in faith, build lasting friendships, and live boldly for Christ through worship, small groups, and mentorship.",
-    schedule: 'Saturdays at 7:00 PM',
+    schedule: 'Sundays with Kids · select Saturdays',
     icon: Flame,
     gradient: 'from-navy-900 to-navy-950',
     href: '/ministries/youth',

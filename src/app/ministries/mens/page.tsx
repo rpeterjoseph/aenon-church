@@ -105,9 +105,9 @@ export default function MensMinistryPage() {
       <section className="section-gap bg-white">
         <div className="max-w-3xl mx-auto section-padding text-center">
           <p className="reveal label-text text-navy-900/40 mb-4">Schedule</p>
-          <h2 className="reveal heading-md text-navy-900 mb-4">Monthly gatherings</h2>
+          <h2 className="reveal heading-md text-navy-900 mb-4">First of every month</h2>
           <p className="reveal reveal-delay-1 body-lg mb-10">
-            We meet monthly for fellowship, prayer, and study.
+            We gather on the first of every month for fellowship, prayer, and study.
             All men are welcome — whether you&apos;ve been walking with Christ
             for decades or are just beginning.
           </p>
