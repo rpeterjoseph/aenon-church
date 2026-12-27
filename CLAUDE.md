@@ -23,8 +23,7 @@ pushing/merging to `main` triggers a production deploy automatically.
   client-only behavior) are split into a server `page.tsx` (exports
   `metadata`, renders the client component) plus a client
   `XxxContent.tsx` (`'use client'`, holds the actual hooks/markup). See
-  `src/app/terms/`, `src/app/sermons/`, `src/app/conference2026/` for the
-  pattern.
+  `src/app/terms/`, `src/app/sermons/` for the pattern.
 - **MaintenanceGate** (`src/components/MaintenanceGate.tsx`): a site-wide
   gate controlled by the `MAINTENANCE_ENABLED` constant at the top of the
   file (currently `false`, i.e. the live site is up). When `true`, it blocks
@@ -119,13 +118,15 @@ pushing/merging to `main` triggers a production deploy automatically.
   carries `contain: paint` — needed because its CSS `transform` triggers a
   Chromium/WebKit bug where text-selection highlights bleed past the
   element into following content; don't remove it.
-- **Homepage promo system**: `SiteChrome` (wraps all pages, in
-  `src/app/layout.tsx`) renders `AnnouncementBar` only on `/`, dismissible
-  via a `localStorage` flag. `PromoModal` (rendered from `HomeContent.tsx`,
-  homepage only) is the "You're Invited" lightbox cross-promoting
-  `/conference2026` and `/gracefestivals2026`. This is currently the only
-  way `/conference2026` is reachable from the homepage — it's still not in
-  the primary nav or footer.
+- **Homepage promo system (removed, planned to return for 2027)**: the
+  site previously had a `SiteChrome`-rendered `AnnouncementBar` (sticky
+  top bar, dismissible via `localStorage`) plus a `PromoModal`
+  ("You're Invited" homepage lightbox) cross-promoting
+  `/conference2026` and `/gracefestivals2026`. Both events, their routes,
+  and these two components were removed once the events passed — see
+  `feature/conference-gracefest-2027` for the preserved original
+  implementation to use as a reference when building the 2027 editions
+  and reinstating this promo system.
 
 ## Known open items (as of 2026-10-23)
 
